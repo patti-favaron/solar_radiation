@@ -7,7 +7,7 @@ If you want to use my code, data and text as part of an academic publication, pl
 
 ### Total irradiance
 
-The total irradiance is estimated by function `tot_rad` in `src/ETR.jl` source. The procedure for generating comparison plots is part of `src/test_ETR.jl`.
+The total irradiance is estimated by function `TotalRad`, and as part of the extraterrestrial radiation estimating function `ExtraRad`, both in `src/ETR.jl` source. The procedure for generating comparison plots is part of `src/test_ETR.jl`.
 
 ## Reference data
 Reference data used for assessing estimation formulae are stored directory
