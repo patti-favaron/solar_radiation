@@ -32,15 +32,15 @@ function main()
         read!(f, irradiance_1AU)
         t = [DateTime(year[i], month[i], day[i], 0, 0, 0) for i in 1:num_data]
         for i in 1:num_data
-            t[i] += Second(Int(floor(fraction_day[i]*86400.0)))
+            t[i] += Second(Int(floor(fraction_day[i]*86400.0f0)))
         end
-        lat = 0.
-        lon = 0.
+        lat = 0.f0
+        lon = 0.f0
         for i in 1:num_data
-            (ret_code, rRa, rAlpha, rRe) = Ra(t[i], lon, lat)
-            Ra[i] = Float32(rRa)
-            Re[i] = Float32(rRe)
-            Alpha[i] = Float32(rAlpha)
+            (ret_code, rRa, rAlpha, rRe) = ExtraRad(t[i], lon, lat)
+            Ra[i] = rRa
+            Re[i] = rRe
+            Alpha[i] = rAlpha
         end
         open("sorce_test.csv", "w") do g
             println(g, "Date.Time,Ra.model,Ra.measure,Ra.diff")
