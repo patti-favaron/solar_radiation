@@ -3,6 +3,12 @@ This repository contains routines and documents related to solar radiation estim
 
 If you want to use my code, data and text as part of an academic publication, please cite this repository by providing its full URL; anyway, you are doing this all at your own risk.
 
+## Estimation modules
+
+### Total irradiance
+
+The total irradiance is estimated by function `tot_rad` in `src/ETR.jl` source. The procedure for generating comparison plots is part of `src/test_ETR.jl`.
+
 ## Reference data
 Reference data used for assessing estimation formulae are stored directory
 
