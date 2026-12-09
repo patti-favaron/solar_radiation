@@ -3,11 +3,11 @@ module ETR
 
 using Dates
 
-export TotalRad
+export TotalIrradiance
 export ExtraRad
 
 # Instantaneous extraterrestrial irradiance at actual orbital distance
-function TotalRad(
+function TotalIrradiance(
     tDateTime::Dates.DateTime,  # Time stamp (s since the Epoch, expressed respect to the "local" meridian)
     rLon::Float64,              # Longitude in degrees, positive eastwards
     rLat::Float64               # Latitude in degrees, positive northwards
